@@ -1,8 +1,8 @@
 class Engraph < Formula
   desc "Local semantic search for Obsidian vaults"
   homepage "https://github.com/devwhodevs/engraph"
-  url "https://github.com/devwhodevs/engraph/archive/refs/tags/v1.7.2.tar.gz"
-  sha256 "f8689549ddeb5234afd25505a6fa73fdd05a49694495b7dbde12b433e58b8d91"
+  url "https://github.com/devwhodevs/engraph/archive/refs/tags/v1.7.3.tar.gz"
+  sha256 "5ef058e3730e2b247a58673d9ecd237ba66011305923b2c782cc3d1a4fab6514"
   license "MIT"
 
   depends_on "cmake" => :build
